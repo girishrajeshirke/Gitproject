@@ -13,6 +13,7 @@ public class App
         System.out.println( "Hello World!" );
         System.out.println("testing for Git");
         System.out.println("i am tracking the changes");
+        System.out.println("I want to test reset");
 
     }
 }
